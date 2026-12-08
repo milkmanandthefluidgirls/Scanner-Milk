@@ -1,8 +1,8 @@
 {
   "season": "2026-27",
   "season_type": "regular",
-  "last_checked": "2026-12-07",
-  "through_date": "2026-12-06",
+  "last_checked": "2026-12-08",
+  "through_date": "2026-12-07",
   "completed_game_ids": [
     "401909088",
     "401909089",
@@ -339,13 +339,17 @@
     "401937099",
     "401937100",
     "401937101",
-    "401937102"
+    "401937102",
+    "401937103",
+    "401937104",
+    "401937105",
+    "401937106"
   ],
-  "games_discovered": 336,
-  "games_stored": 336,
-  "player_game_rows": 7426,
-  "scoreboard_days_success": 67,
-  "scoreboard_days_total": 67,
+  "games_discovered": 340,
+  "games_stored": 340,
+  "player_game_rows": 7519,
+  "scoreboard_days_success": 68,
+  "scoreboard_days_total": 68,
   "failures": [],
   "complete": true
 }
