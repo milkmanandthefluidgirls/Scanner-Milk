@@ -1,8 +1,8 @@
 {
   "season": "2026-27",
   "season_type": "regular",
-  "last_checked": "2026-12-24",
-  "through_date": "2026-12-23",
+  "last_checked": "2026-12-25",
+  "through_date": "2026-12-24",
   "completed_game_ids": [
     "401909088",
     "401909089",
@@ -461,8 +461,8 @@
   "games_discovered": 453,
   "games_stored": 453,
   "player_game_rows": 9981,
-  "scoreboard_days_success": 84,
-  "scoreboard_days_total": 84,
+  "scoreboard_days_success": 85,
+  "scoreboard_days_total": 85,
   "failures": [],
   "complete": true
 }
